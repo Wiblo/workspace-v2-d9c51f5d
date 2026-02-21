@@ -40,58 +40,57 @@ export interface GoogleRating {
 /**
  * Customer testimonials.
  * Edit this array to add, remove, or modify testimonials.
- *
- * Tips:
- * - Use real customer feedback when possible
- * - Include specific details about their experience
- * - Vary the length of quotes for visual interest
- * - Higher ratings (4-5 stars) are more impactful
  */
 export const testimonials: Testimonial[] = [
   {
     id: "1",
-    name: "Sarah M.",
-    text: "Excellent service from start to finish. The staff was professional and friendly, and I saw real results after just a few sessions. Highly recommend to anyone looking for quality care.",
+    name: "Emma R.",
+    text: "After months of lower back pain, Proactive Therapy completely changed my life. The physiotherapists took the time to properly assess my condition and designed a treatment plan that actually worked. I'm now pain-free and back to running.",
     rating: 5,
+    role: "Marathon Runner",
     source: "google",
     isGoogleVerified: true,
-    date: "2 weeks ago",
+    date: "1 week ago",
   },
   {
     id: "2",
-    name: "James P.",
-    text: "I've been coming here for months now and the improvement in my condition has been remarkable. The team really takes the time to understand your needs and create a personalized treatment plan.",
+    name: "Tom H.",
+    text: "Outstanding care after my ACL surgery. The team at Proactive Therapy guided me through every stage of my rehabilitation. Their expertise and encouragement got me back on the football field faster than I ever expected.",
     rating: 5,
+    role: "Football Player",
     source: "google",
     isGoogleVerified: true,
-    date: "1 month ago",
+    date: "3 weeks ago",
   },
   {
     id: "3",
-    name: "Michelle K.",
-    text: "After trying several other places, I finally found a practice that actually listens. They explained everything clearly and I felt comfortable throughout the entire process.",
+    name: "Sandra L.",
+    text: "I'd been struggling with chronic neck pain from desk work for years. The manual therapy and posture programme they gave me has made a huge difference. I highly recommend them to anyone who spends long hours at a computer.",
     rating: 5,
+    role: "Graphic Designer",
     source: "google",
     isGoogleVerified: true,
     date: "1 month ago",
   },
   {
     id: "4",
-    name: "David R.",
-    text: "Great experience overall. The facility is clean and modern, appointments run on time, and the results speak for themselves. Will definitely continue my treatment here.",
+    name: "Michael B.",
+    text: "Professional, knowledgeable, and genuinely caring. The clinic is spotless, appointments always run on time, and the results have been fantastic. This is the best physiotherapy practice I've ever been to.",
     rating: 5,
+    role: "Construction Manager",
     source: "google",
     isGoogleVerified: true,
     date: "2 months ago",
   },
   {
     id: "5",
-    name: "Lisa T.",
-    text: "Very impressed with the level of care and attention. They genuinely care about their patients and it shows in everything they do.",
-    rating: 4,
+    name: "Priya K.",
+    text: "The dry needling combined with exercise rehabilitation has done wonders for my shoulder injury. I was sceptical at first but the evidence-based approach at Proactive Therapy really delivers results. Very impressed.",
+    rating: 5,
+    role: "Yoga Instructor",
     source: "google",
     isGoogleVerified: true,
-    date: "3 months ago",
+    date: "2 months ago",
   },
 ]
 
@@ -100,9 +99,9 @@ export const testimonials: Testimonial[] = [
  * Update this with your actual Google Business data.
  */
 export const googleRating: GoogleRating = {
-  average: 4.8,
-  count: 127,
-  url: "https://g.page/r/your-google-business-url",
+  average: 4.9,
+  count: 214,
+  url: "https://g.page/r/proactive-therapy",
 }
 
 // ============================================================================

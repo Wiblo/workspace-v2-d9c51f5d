@@ -17,10 +17,10 @@ const overlayOpacity = 20
 /** Hero content - edit these values directly */
 const heroContent = {
   subtitle: `Welcome to ${businessInfo.name}`,
-  title: "Your Compelling Headline Goes Here",
-  backgroundImage: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1920&h=1080&fit=crop",
-  backgroundImageAlt: "Professional business environment",
-  ctaText: "Get Started",
+  title: "Move Better. Feel Better. Live Better.",
+  backgroundImage: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=1920&h=1080&fit=crop",
+  backgroundImageAlt: "Physiotherapist working with a patient during rehabilitation",
+  ctaText: "Book Your Appointment",
   ctaUrl: businessInfo.bookingUrl || "/contact",
 }
 

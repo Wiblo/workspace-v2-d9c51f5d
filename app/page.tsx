@@ -1,67 +1,65 @@
-/**
- * HOME PAGE
- *
- * This page is a template placeholder. Customize it for your client's business.
- *
- * TYPICAL HOME PAGE STRUCTURE:
- * 1. Hero Section - Main headline, value proposition, CTA
- * 2. Featured Services - Highlight 3-4 key services
- * 3. About Preview - Brief intro with link to full about page
- * 4. Features/Benefits - Why choose this business
- * 5. CTA Section - Call to action (book appointment, contact, etc.)
- * 6. Location Section - Address, map, hours
- * 7. FAQ Section - Common questions
- *
- * AVAILABLE COMPONENTS (in components/sections/):
- * - hero/HeroSection - Full hero with image and CTA
- * - services/FeaturedServices - Grid of featured services
- * - about/AboutPreview - Short about section with link
- * - features/FeaturesSection - Benefits/features grid
- * - cta/CTASection - Call to action banner
- * - location/LocationSection - Business location and hours
- * - faq/FAQSection - Frequently asked questions
- *
- * BEFORE ADDING COMPONENTS:
- * 1. Update lib/data/ with the client's business information
- * 2. Read docs/brand-guide.md for colors and typography
- * 3. Customize each component's content to match the business
- * 4. Follow the brand colors defined in globals.css
- *
- * EXAMPLE IMPLEMENTATION:
- * ```tsx
- * import { HeroSection } from "@/components/sections/hero/HeroSection"
- * import { FeaturedServices } from "@/components/sections/services/FeaturedServices"
- * import { AboutPreview } from "@/components/sections/about/AboutPreview"
- * import { FeaturesSection } from "@/components/sections/features/FeaturesSection"
- * import { CTASection } from "@/components/sections/cta/CTASection"
- * import { LocationSection } from "@/components/sections/location/LocationSection"
- * import { FAQSection } from "@/components/sections/faq/FAQSection"
- *
- * export default function HomePage() {
- *   return (
- *     <>
- *       <HeroSection />
- *       <FeaturedServices />
- *       <AboutPreview />
- *       <FeaturesSection />
- *       <CTASection />
- *       <LocationSection />
- *       <FAQSection />
- *     </>
- *   )
- * }
- * ```
- */
+import type { Metadata } from "next"
+import { HeroSection } from "@/components/sections/hero/HeroSection"
+import { FeaturedServices } from "@/components/sections/services/FeaturedServices"
+import { AboutPreview } from "@/components/sections/about/AboutPreview"
+import { FeaturesSection } from "@/components/sections/features/FeaturesSection"
+import { TestimonialsSection } from "@/components/sections/testimonials/TestimonialsSection"
+import { CTASection } from "@/components/sections/cta/CTASection"
+import { LocationSection } from "@/components/sections/location/LocationSection"
+import { FAQSection } from "@/components/sections/faq/FAQSection"
+import { businessInfo } from "@/lib/data/business-info"
+
+export const metadata: Metadata = {
+  title: `${businessInfo.name} | Expert Physiotherapy & Rehabilitation`,
+  description:
+    "Proactive Therapy is a leading physiotherapy practice offering expert manual therapy, exercise rehabilitation, sports physiotherapy, and more. Book your appointment today and start your recovery journey.",
+  keywords: [
+    "physiotherapy",
+    "physical therapy",
+    "rehabilitation",
+    "sports physiotherapy",
+    "manual therapy",
+    "exercise rehabilitation",
+    "dry needling",
+    "hydrotherapy",
+    "pain management",
+    "injury recovery",
+  ],
+  openGraph: {
+    title: `${businessInfo.name} | Expert Physiotherapy & Rehabilitation`,
+    description:
+      "Move better, feel better, live better with expert physiotherapy care from Proactive Therapy. Evidence-based treatment tailored to your recovery goals.",
+    url: businessInfo.url,
+    siteName: businessInfo.name,
+    type: "website",
+  },
+}
+
 export default function HomePage() {
   return (
-    <div className="flex min-h-[60vh] flex-col items-center justify-center px-4 text-center">
-      <h1 className="text-4xl font-bold tracking-tight text-balance">
-        Home Page Under Construction
-      </h1>
-      <p className="mt-4 max-w-md text-lg text-muted-foreground">
-        This page is being customized for your business. Ask the AI to build
-        your home page with your brand and content.
-      </p>
-    </div>
+    <>
+      <HeroSection />
+      <FeaturedServices
+        title="Our Most Popular Treatments"
+        subtitle="From sports injuries to chronic pain, our physiotherapists deliver expert care across a wide range of conditions."
+        ctaText="View All Services"
+        ctaUrl="/services"
+      />
+      <AboutPreview />
+      <FeaturesSection />
+      <TestimonialsSection
+        title="What Our Patients Say"
+        subtitle="Hear from patients who have experienced the Proactive Therapy difference."
+      />
+      <CTASection />
+      <LocationSection
+        title="Visit Our Clinic"
+        bookingText="Book Now"
+      />
+      <FAQSection
+        title="Frequently Asked Questions"
+        subtitle="Find answers to common questions about physiotherapy and what to expect at Proactive Therapy."
+      />
+    </>
   )
 }

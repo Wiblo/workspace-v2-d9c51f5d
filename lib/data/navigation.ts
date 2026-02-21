@@ -100,15 +100,17 @@ export function getSocialLinksWithUrls(businessInfo: {
 
 /**
  * Get quick links with optional booking URL appended.
+ * Treats URLs starting with "/" or relative paths as internal links.
  */
 export function getQuickLinksWithBooking(bookingUrl?: string): NavItem[] {
   const links = [...quickLinks]
 
   if (bookingUrl) {
+    const isExternal = bookingUrl.startsWith("http://") || bookingUrl.startsWith("https://")
     links.push({
-      label: "Book Appointment",
+      label: "Book Now",
       href: bookingUrl,
-      external: true,
+      external: isExternal,
     })
   }
 

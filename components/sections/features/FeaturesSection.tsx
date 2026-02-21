@@ -24,29 +24,29 @@ export function FeaturesSection({ className }: FeaturesSectionProps) {
   const blocks: FeatureBlock[] = [
     {
       id: "feature-1",
-      title: "Why Choose Us",
+      title: "Expert, Evidence-Based Care",
       description:
-        "We bring years of experience and dedication to every project. Our team is committed to delivering exceptional results that exceed your expectations. We take the time to understand your unique needs and tailor our approach accordingly.",
-      image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=800&fit=crop",
-      imageAlt: "Team collaboration",
+        "Our highly qualified physiotherapists stay at the forefront of the latest research and clinical techniques. Every treatment plan is grounded in evidence-based practice and tailored specifically to you. We take the time to fully understand your condition, your goals, and your lifestyle — so you receive care that genuinely works.",
+      image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=800&fit=crop",
+      imageAlt: "Physiotherapist performing expert hands-on treatment",
       imagePosition: "right",
     },
     {
       id: "feature-2",
-      title: "Our Approach",
+      title: "A Personalised Treatment Plan",
       description:
-        "We believe in a personalized approach that puts you first. From your initial consultation to the final result, we ensure clear communication and transparency at every step. Your satisfaction is our top priority.",
-      image: "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&h=800&fit=crop",
-      imageAlt: "Professional consultation",
+        "No two patients are the same, and neither are their treatment plans. After a thorough initial assessment, your physiotherapist will design a programme built around your specific injury, fitness level, and recovery goals. We combine hands-on therapy, targeted exercise, and practical education to help you recover faster and stay injury-free.",
+      image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=800&fit=crop",
+      imageAlt: "Physiotherapist reviewing personalised treatment plan with patient",
       imagePosition: "left",
     },
     {
       id: "feature-3",
-      title: "Results You Can Trust",
+      title: "Lasting Results, Not Quick Fixes",
       description:
-        "Our track record speaks for itself. We have helped countless clients achieve their goals and we are ready to help you too. Experience the difference that expertise and genuine care can make.",
-      image: "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=800&h=800&fit=crop",
-      imageAlt: "Successful results",
+        "At Proactive Therapy, we focus on long-term outcomes. Our goal is not just to relieve your pain today, but to address the root causes so it doesn't come back. We empower you with the knowledge and tools to maintain your health beyond the clinic — because true recovery means getting back to the life you love.",
+      image: "https://images.unsplash.com/photo-1620058024897-7e0a81cac6b7?w=800&h=800&fit=crop",
+      imageAlt: "Patient celebrating recovery and return to active lifestyle",
       imagePosition: "right",
     },
   ]

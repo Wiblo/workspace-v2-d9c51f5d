@@ -1,13 +1,23 @@
-import { Geist, Geist_Mono } from "next/font/google"
+import { Plus_Jakarta_Sans, DM_Sans, Geist_Mono } from "next/font/google"
 import "./globals.css"
-// import { Navbar } from "@/components/layout/Navbar"
-// import { Footer } from "@/components/layout/Footer"
+import { Navbar } from "@/components/layout/Navbar"
+import { Footer } from "@/components/layout/Footer"
 import { JsonLd, generateLocalBusinessSchema } from "@/lib/seo/json-ld"
 import { generateRootMetadata } from "@/lib/seo/metadata"
 import { WibloDesignBridge } from "@/components/wiblo-design-bridge"
 
-const geistSans = Geist({
+// Headings font — Plus Jakarta Sans: modern, confident, premium feel
+const jakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
+  variable: "--font-heading",
+  weight: ["400", "500", "600", "700", "800"],
+})
+
+// Body font — DM Sans: clean, friendly, highly legible
+const dmSans = DM_Sans({
+  subsets: ["latin"],
+  variable: "--font-sans",
+  weight: ["400", "500", "600"],
 })
 
 const geistMono = Geist_Mono({
@@ -49,8 +59,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={geistSans.className}>
-      <body className={`${geistMono.variable} antialiased`}>
+    <html lang="en" className={`${jakartaSans.variable} ${dmSans.variable} ${geistMono.variable}`}>
+      <body className="antialiased">
         <WibloDesignBridge />
 
         {/* Skip link for keyboard navigation */}
@@ -64,13 +74,11 @@ export default function RootLayout({
         {/* LocalBusiness JSON-LD for SEO */}
         <JsonLd data={generateLocalBusinessSchema()} />
 
-        {/* TODO: Uncomment Navbar after customizing for the business */}
-        {/* <Navbar /> */}
+        <Navbar />
 
         <main id="main-content">{children}</main>
 
-        {/* TODO: Uncomment Footer after customizing for the business */}
-        {/* <Footer /> */}
+        <Footer />
       </body>
     </html>
   )

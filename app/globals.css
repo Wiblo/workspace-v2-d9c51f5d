@@ -6,7 +6,8 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-sans);
+  --font-heading: var(--font-heading);
   --font-mono: var(--font-geist-mono);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
@@ -47,87 +48,88 @@
 }
 
 :root {
-  --radius: 0.625rem;
+  --radius: 0.75rem;
   /*
-   * Slate Blue Theme
-   * Professional, trustworthy blue used sparingly
-   * Primary: Slate blue for buttons and key actions
-   * Neutrals: Warm grays to avoid clinical coldness
+   * Proactive Therapy — Purple Brand Theme
+   * Rich, confident purple for a premium physiotherapy clinic
+   * Tagline: "Move Better. Feel Better. Live Better."
+   * Primary: Rich purple for buttons and key actions (oklch hue 300)
+   * Neutrals: Warm whites with subtle purple undertones
    */
   --background: oklch(0.995 0 0);
-  --foreground: oklch(0.15 0.01 240);
+  --foreground: oklch(0.15 0.01 300);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.15 0.01 240);
+  --card-foreground: oklch(0.15 0.01 300);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.15 0.01 240);
-  /* Primary: Warm slate blue - main brand color */
-  --primary: oklch(0.55 0.12 240);
+  --popover-foreground: oklch(0.15 0.01 300);
+  /* Primary: Rich confident purple — main brand color */
+  --primary: oklch(0.50 0.20 300);
   --primary-foreground: oklch(0.98 0 0);
-  /* Secondary: Light blue-gray for subtle backgrounds */
-  --secondary: oklch(0.82 0.03 240);
-  --secondary-foreground: oklch(0.2 0.02 240);
-  /* Muted: Soft blue-gray */
-  --muted: oklch(0.96 0.01 240);
-  --muted-foreground: oklch(0.45 0.02 240);
-  /* Accent: Light blue for hover states */
-  --accent: oklch(0.94 0.03 240);
-  --accent-foreground: oklch(0.2 0.02 240);
+  /* Secondary: Soft lavender for subtle backgrounds */
+  --secondary: oklch(0.94 0.04 300);
+  --secondary-foreground: oklch(0.22 0.04 300);
+  /* Muted: Very light lavender for quiet areas */
+  --muted: oklch(0.96 0.01 300);
+  --muted-foreground: oklch(0.48 0.02 300);
+  /* Accent: Light lavender for hover states */
+  --accent: oklch(0.92 0.04 300);
+  --accent-foreground: oklch(0.22 0.03 300);
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.91 0.01 240);
-  --input: oklch(0.91 0.01 240);
-  --ring: oklch(0.55 0.12 240);
+  --border: oklch(0.90 0.02 300);
+  --input: oklch(0.90 0.02 300);
+  --ring: oklch(0.50 0.20 300);
   /* Chart colors */
-  --chart-1: oklch(0.55 0.12 240);
-  --chart-2: oklch(0.6 0.1 200);
-  --chart-3: oklch(0.5 0.08 280);
-  --chart-4: oklch(0.65 0.1 160);
-  --chart-5: oklch(0.6 0.12 45);
+  --chart-1: oklch(0.50 0.20 300);
+  --chart-2: oklch(0.60 0.15 270);
+  --chart-3: oklch(0.55 0.16 330);
+  --chart-4: oklch(0.65 0.12 240);
+  --chart-5: oklch(0.60 0.14 210);
   /* Sidebar */
-  --sidebar: oklch(0.98 0.005 240);
-  --sidebar-foreground: oklch(0.15 0.01 240);
-  --sidebar-primary: oklch(0.55 0.12 240);
+  --sidebar: oklch(0.98 0.005 300);
+  --sidebar-foreground: oklch(0.15 0.01 300);
+  --sidebar-primary: oklch(0.50 0.20 300);
   --sidebar-primary-foreground: oklch(0.98 0 0);
-  --sidebar-accent: oklch(0.94 0.03 240);
-  --sidebar-accent-foreground: oklch(0.2 0.02 240);
-  --sidebar-border: oklch(0.91 0.01 240);
-  --sidebar-ring: oklch(0.55 0.12 240);
+  --sidebar-accent: oklch(0.92 0.04 300);
+  --sidebar-accent-foreground: oklch(0.22 0.03 300);
+  --sidebar-border: oklch(0.90 0.02 300);
+  --sidebar-ring: oklch(0.50 0.20 300);
 }
 
 .dark {
-  --background: oklch(0.14 0.015 240);
-  --foreground: oklch(0.96 0.005 240);
-  --card: oklch(0.18 0.015 240);
-  --card-foreground: oklch(0.96 0.005 240);
-  --popover: oklch(0.18 0.015 240);
-  --popover-foreground: oklch(0.96 0.005 240);
-  /* Primary: Brighter blue for dark mode */
-  --primary: oklch(0.7 0.12 240);
-  --primary-foreground: oklch(0.14 0.015 240);
-  --secondary: oklch(0.22 0.02 240);
-  --secondary-foreground: oklch(0.96 0.005 240);
-  --muted: oklch(0.22 0.02 240);
-  --muted-foreground: oklch(0.65 0.02 240);
-  --accent: oklch(0.26 0.04 240);
-  --accent-foreground: oklch(0.96 0.005 240);
+  --background: oklch(0.13 0.02 300);
+  --foreground: oklch(0.96 0.005 300);
+  --card: oklch(0.17 0.02 300);
+  --card-foreground: oklch(0.96 0.005 300);
+  --popover: oklch(0.17 0.02 300);
+  --popover-foreground: oklch(0.96 0.005 300);
+  /* Primary: Brighter purple for dark mode — maintains contrast */
+  --primary: oklch(0.68 0.18 300);
+  --primary-foreground: oklch(0.13 0.02 300);
+  --secondary: oklch(0.22 0.03 300);
+  --secondary-foreground: oklch(0.96 0.005 300);
+  --muted: oklch(0.22 0.03 300);
+  --muted-foreground: oklch(0.65 0.02 300);
+  --accent: oklch(0.26 0.05 300);
+  --accent-foreground: oklch(0.96 0.005 300);
   --destructive: oklch(0.704 0.191 22.216);
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.7 0.12 240);
+  --ring: oklch(0.68 0.18 300);
   /* Chart colors */
-  --chart-1: oklch(0.7 0.12 240);
-  --chart-2: oklch(0.65 0.1 200);
-  --chart-3: oklch(0.6 0.08 280);
-  --chart-4: oklch(0.7 0.1 160);
-  --chart-5: oklch(0.7 0.12 45);
+  --chart-1: oklch(0.68 0.18 300);
+  --chart-2: oklch(0.65 0.14 270);
+  --chart-3: oklch(0.65 0.15 330);
+  --chart-4: oklch(0.68 0.12 240);
+  --chart-5: oklch(0.65 0.13 210);
   /* Sidebar */
-  --sidebar: oklch(0.16 0.015 240);
-  --sidebar-foreground: oklch(0.96 0.005 240);
-  --sidebar-primary: oklch(0.7 0.12 240);
-  --sidebar-primary-foreground: oklch(0.14 0.015 240);
-  --sidebar-accent: oklch(0.26 0.04 240);
-  --sidebar-accent-foreground: oklch(0.96 0.005 240);
+  --sidebar: oklch(0.15 0.02 300);
+  --sidebar-foreground: oklch(0.96 0.005 300);
+  --sidebar-primary: oklch(0.68 0.18 300);
+  --sidebar-primary-foreground: oklch(0.13 0.02 300);
+  --sidebar-accent: oklch(0.26 0.05 300);
+  --sidebar-accent-foreground: oklch(0.96 0.005 300);
   --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.7 0.12 240);
+  --sidebar-ring: oklch(0.68 0.18 300);
 }
 
 @layer base {

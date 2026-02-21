@@ -6,23 +6,23 @@
  */
 export const businessInfo = {
   // Core Business Details
-  name: "Your Business Name",
-  tagline: "Your compelling tagline goes here",
+  name: "Proactive Therapy",
+  tagline: "Move Better. Feel Better. Live Better.",
   description:
-    "A brief description of what your business does and who you serve. This appears in the footer and meta descriptions.",
+    "Proactive Therapy is a leading physiotherapy practice dedicated to helping you recover faster, move without pain, and perform at your best. Our expert physiotherapists provide personalised, evidence-based care for every patient.",
 
   // Contact Information
-  phone: "(555) 000-0000",
-  phoneSecondary: "", // Optional secondary phone number
-  email: "hello@example.com",
+  phone: "(555) 234-5678",
+  phoneSecondary: "",
+  email: "hello@proactivetherapy.com",
 
   // Physical Location
   address: {
-    street: "123 Main Street",
-    area: "", // Optional: neighborhood, suite, or building name
-    city: "Your City",
-    state: "ST",
-    zip: "00000",
+    street: "45 Health Avenue",
+    area: "Suite 102",
+    city: "Wellness City",
+    state: "CA",
+    zip: "90210",
     country: "US",
   },
 
@@ -37,24 +37,24 @@ export const businessInfo = {
     /** Google Maps Place ID (find at: https://developers.google.com/maps/documentation/places/web-service/place-id) */
     placeId: "",
     /** Display name for the location on maps */
-    locationName: "Your Business Name",
+    locationName: "Proactive Therapy",
     /** Google Maps API key (optional, for embed without place ID) */
     apiKey: "",
   },
 
   // Business Hours
   hours: {
-    monday: "9:00 AM - 5:00 PM",
-    tuesday: "9:00 AM - 5:00 PM",
-    wednesday: "9:00 AM - 5:00 PM",
-    thursday: "9:00 AM - 5:00 PM",
-    friday: "9:00 AM - 5:00 PM",
-    saturday: "Closed",
+    monday: "8:00 AM - 6:00 PM",
+    tuesday: "8:00 AM - 6:00 PM",
+    wednesday: "8:00 AM - 6:00 PM",
+    thursday: "8:00 AM - 6:00 PM",
+    friday: "8:00 AM - 5:00 PM",
+    saturday: "9:00 AM - 2:00 PM",
     sunday: "Closed",
   } as Record<string, string>,
 
   // Timezone for open/closed status calculation
-  timezone: "America/New_York",
+  timezone: "America/Los_Angeles",
 
   // Social Media (leave empty string if not used)
   social: {
@@ -66,12 +66,12 @@ export const businessInfo = {
   },
 
   // Website
-  url: "https://example.com",
+  url: "https://proactivetherapy.com",
   logo: "/logo.png",
 
   // Booking (leave empty string if no booking system)
-  bookingUrl: "https://example.com/book",
-  showBookingButton: true, // Set to false to hide booking buttons in navbar/footer
+  bookingUrl: "/contact",
+  showBookingButton: true,
 
   // Optional: Price range for schema.org ($, $$, $$$, $$$$)
   priceRange: "$$",

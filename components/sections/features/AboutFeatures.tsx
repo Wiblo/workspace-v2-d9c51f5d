@@ -24,30 +24,43 @@ export function AboutFeatures({ className }: FeaturesSectionProps) {
   const blocks: FeatureBlock[] = [
     {
       id: "value-1",
-      title: "Our Mission",
+      title: "Evidence-Based Care",
       description:
-        "We are driven by a simple yet powerful mission: to help our clients achieve their goals and improve their lives. Every decision we make is guided by this commitment to your success and well-being.",
-      image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=800&fit=crop",
-      imageAlt: "Team collaboration meeting",
+        "Every treatment we provide is grounded in the latest clinical research and best-practice guidelines. We don't rely on outdated techniques — our physiotherapists continuously update their knowledge so that your treatment reflects what the science says actually works.",
+      image:
+        "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=800&fit=crop",
+      imageAlt: "Physiotherapist reviewing clinical notes",
       imagePosition: "right",
     },
     {
       id: "value-2",
-      title: "Our Values",
+      title: "Patient-Centred Approach",
       description:
-        "Integrity, excellence, and compassion form the foundation of everything we do. We believe in treating every client with respect and providing honest, transparent service that you can trust.",
-      image: "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&h=800&fit=crop",
-      imageAlt: "Professional team discussion",
+        "You are at the heart of everything we do. We take the time to understand your goals, your lifestyle, and what matters most to you — then build a personalised treatment plan around your individual needs. No cookie-cutter protocols here.",
+      image:
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&h=800&fit=crop",
+      imageAlt: "Physiotherapist consulting with a patient",
       imagePosition: "left",
     },
     {
       id: "value-3",
-      title: "Our Commitment",
+      title: "Results-Focused",
       description:
-        "We are committed to continuous improvement and staying at the forefront of our industry. Our team regularly participates in training and education to ensure we provide you with the best possible service.",
-      image: "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=800&h=800&fit=crop",
-      imageAlt: "Professional development",
+        "We measure our success by yours. Whether your goal is to return to sport, eliminate chronic pain, or simply carry the groceries without discomfort, we set clear milestones and track your progress every step of the way to make sure you get there.",
+      image:
+        "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=800&fit=crop",
+      imageAlt: "Patient completing rehabilitation exercise",
       imagePosition: "right",
+    },
+    {
+      id: "value-4",
+      title: "Continuous Learning",
+      description:
+        "The world of physiotherapy never stands still, and neither do we. Our team regularly attends conferences, professional development courses, and peer-learning sessions to ensure we always bring the most current and effective techniques to our patients.",
+      image:
+        "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=800&h=800&fit=crop",
+      imageAlt: "Healthcare professionals in a training session",
+      imagePosition: "left",
     },
   ]
 

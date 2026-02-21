@@ -15,11 +15,11 @@ const overlayOpacity = 20
 
 /** Hero content - edit these values directly */
 const heroContent = {
-  subtitle: "What We Offer",
-  title: "Our Services",
-  backgroundImage: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1920&h=1080&fit=crop",
-  backgroundImageAlt: "Our services",
-  ctaText: "Contact Us",
+  subtitle: "Expert Physiotherapy Care",
+  title: "Our Physiotherapy Services",
+  backgroundImage: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1920&h=1080&fit=crop",
+  backgroundImageAlt: "Physiotherapist working with a patient",
+  ctaText: "Book an Appointment",
   ctaUrl: "/contact",
 }
 
